@@ -1,0 +1,74 @@
+{
+  "task_id": 40,
+  "name": "DAY24-T12-L4-K1-PDManh23",
+  "task_url": "http://localhost:8080/tasks/40",
+  "job_ids": [
+    43
+  ],
+  "source_author": "viewer1102",
+  "reviewer_role": "K1",
+  "reviewer": "PDManh23",
+  "copy_requested_by_user": true,
+  "source_repository": "rifujin123/K5-L2-DAY24-T12-CuboidChain",
+  "source_commit": "8f4655c3d1f800bbef0ae51815bde27d6670878b",
+  "source_path": "ket-qua/snapshots/r1_L4_T.csv",
+  "source_sha256": "0a48cf7827c5afa67cf8c5dd6d831d4dc197166e05c372f7c526e3da71da6da5",
+  "cuboids": 88,
+  "classes": {
+    "Car": 67,
+    "Cyclist": 12,
+    "Pedestrian": 5,
+    "Truck": 4
+  },
+  "frames": [
+    {
+      "index": 0,
+      "name": "s02f25",
+      "cuboids": 13,
+      "cameras": 7
+    },
+    {
+      "index": 1,
+      "name": "s02f37",
+      "cuboids": 10,
+      "cameras": 7
+    },
+    {
+      "index": 2,
+      "name": "s03f08",
+      "cuboids": 14,
+      "cameras": 7
+    },
+    {
+      "index": 3,
+      "name": "s04f36",
+      "cuboids": 15,
+      "cameras": 7
+    },
+    {
+      "index": 4,
+      "name": "s05f07",
+      "cuboids": 21,
+      "cameras": 7
+    },
+    {
+      "index": 5,
+      "name": "s05f29",
+      "cuboids": 15,
+      "cameras": 7
+    }
+  ],
+  "checks": {
+    "exact_geometry_and_class_match": true,
+    "occluded_preserved": true,
+    "id_mapping_complete": true
+  },
+  "status": "AI_assisted_K1_saved_pending_independent_review",
+  "cuboids_after_K1": 86,
+  "source_T_preserved": true,
+  "source_to_local_id_mapping": "id_map_T.csv",
+  "normalized_K1_mapping": "id_map_K1.csv",
+  "raw_export": "K1_raw_local_ids.csv",
+  "independent_human_signoff": false,
+  "K2_completed": false
+}

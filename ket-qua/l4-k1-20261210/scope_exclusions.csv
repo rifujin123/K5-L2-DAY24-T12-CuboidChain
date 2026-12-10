@@ -1,0 +1,3 @@
+frame,source_box_id,local_box_id,distance_m,rule,action,note
+s04f36,7577,6397,51.06315507430806,R-T12-02,excluded_from_K1,Tâm hộp ngoài phạm vi 50 m. Loại khỏi K1 theo R-T12-02; giữ nguyên hộp ở T nguồn và bản sao lưu; không ghi E6 hộp ma.
+s05f29,7581,6433,59.79890467786561,R-T12-02,excluded_from_K1,Tâm hộp ngoài phạm vi 50 m. Loại khỏi K1 theo R-T12-02; giữ nguyên hộp ở T nguồn và bản sao lưu; không ghi E6 hộp ma.

@@ -1,0 +1,55 @@
+{
+  "task_id": 40,
+  "job_id": 43,
+  "source_commit": "8f4655c3d1f800bbef0ae51815bde27d6670878b",
+  "source_T_sha256": "0a48cf7827c5afa67cf8c5dd6d831d4dc197166e05c372f7c526e3da71da6da5",
+  "raw_K1_sha256": "b197bd541b3a228fe4012e6bfbe3701d654e2f7d9298edfe2f98ca78624d2ab0",
+  "normalized_K1_sha256": "c93cd3d4f49e77801a7f207dab08101a67714b94f93f9ce00c36de6899ac4f7a",
+  "source_cuboids": 88,
+  "K1_cuboids": 86,
+  "updated_existing_cuboids": 54,
+  "E6_deletions": 1,
+  "outside_50m_exclusions": 2,
+  "E5_additions": 1,
+  "changed_objects": 58,
+  "audit_rows": 69,
+  "audit_codes": {
+    "E5": 1,
+    "E8": 53,
+    "E1": 1,
+    "E2": 4,
+    "E3": 6,
+    "E4": 3,
+    "E6": 1
+  },
+  "audit_levels": {
+    "nang": 2,
+    "nhe": 53,
+    "chinh": 14
+  },
+  "classes": {
+    "Car": 62,
+    "Cyclist": 12,
+    "Pedestrian": 6,
+    "Truck": 6
+  },
+  "frames": {
+    "s02f25": 14,
+    "s02f37": 10,
+    "s03f08": 14,
+    "s04f36": 14,
+    "s05f07": 21,
+    "s05f29": 13
+  },
+  "pending_groups": 8,
+  "readback_verified": true,
+  "AI_assisted": true,
+  "independent_human_signoff": false,
+  "review_status": "pending_K2_and_ambiguity_resolution",
+  "batch_decision": "Hold",
+  "script_flags_T": 12,
+  "script_flags_K1": 5,
+  "structure_check": "round-1",
+  "source_and_canonical_hashes_verified": true,
+  "unrelated_audit_rows_preserved": true
+}

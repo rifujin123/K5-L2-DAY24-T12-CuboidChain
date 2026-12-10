@@ -1,0 +1,9 @@
+case_id,frame,source_box_ids,local_box_ids,status,note
+L4-K1-01,s02f25,,6434,pending_K2_or_author,"Người mới sau bảng quảng cáo: chỉ chân lộ; kiểm lại h=1.70 m và yaw 270 độ trên CVAT. Vị trí chân được đối chiếu camera/LiDAR, phần trên bị che hoàn toàn."
+L4-K1-02,s02f37,7213,6364,pending_K2_or_author,"R_DAY=0.315 m sát ngưỡng; đường ít điểm và xe bị che. Giữ z/h, cần Side CVAT xác nhận mặt đường tại chân xe."
+L4-K1-03,s03f08,"7229,7572","6379,6381",pending_K2_or_author,Nhóm người/xe bên góc giao lộ trên cam03/cam07: giữ Cyclist áo vàng và Pedestrian có sẵn; cần đếm lại người đứng cạnh để tránh thiếu vật hoặc nhầm Pedestrian/Cyclist.
+L4-K1-04,s04f36,,,pending_K2_or_author,"cam01/cam06 phía bên kia đường có người lái xe hai bánh xa ở khoảng x=12..18,y=-20..-40 m, chưa có hộp xác nhận. Cần tách cụm và bổ sung nếu tâm <=50 m theo R-T12-02."
+L4-K1-05,s05f07,7264,6413,pending_K2_or_author,"Hộp Car xa x=0.18,y=-28.35 m chỉ 15 điểm, bị Lexus che. Yaw +95 độ nghi ngược hướng, nhưng ảnh hiện tại chưa tách được đầu/đuôi chắc chắn; giữ yaw và bật occluded, chuyển K2."
+L4-K1-06,s05f07,7255,6404,pending_K2_or_author,Van đỏ-trắng trên cam01/cam03 có cửa kính: cần xác nhận chở khách hay chở hàng trước khi đổi Car/Truck. Giữ Car và kích thước nguồn.
+L4-K1-07,s05f07,7258,6407,pending_K2_or_author,"R_DAY=-1.041 m do vùng lân cận chủ yếu cây, đường bị che. cam09 có MPV thật, cụm LiDAR thân xe riêng. Giữ z/h, không dịch hộp theo nền ước lượng -0.470 m; cần K2 đo đường trực tiếp."
+L4-K1-08,s05f29,"7275,7283","6426,6432",pending_K2_or_author,"6426 có cụm mặt bên dạng ô tô nhưng camera bị hàng cây che; giữ và bật occluded. 6432 là van chở hàng, đã đổi Truck; phần bánh và nền bị che, cần xác nhận đủ l/h và đáy trước khi chốt."

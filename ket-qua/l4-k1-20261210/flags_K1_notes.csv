@@ -1,0 +1,6 @@
+frame,box_id,ma_loi,luat,status,note
+s02f25,7567,E2,R_DAY,not_confirmed_road_vs_sidewalk,"Người đứng trên vỉa hè; mặt cắt có nền vỉa hè cao hơn percentile mặt đường. Đáy nguồn gần nền tại chân người, giữ z/h; không tính E2 chỉ từ R_DAY."
+s02f37,7213,E2,R_DAY,pending,"Gap 0.315 m sát ngưỡng, đường ít điểm và xe bị che; giữ z/h, chuyển L4-K1-02."
+s02f37,7569,E2,R_DAY,not_confirmed_road_vs_sidewalk,"Hai người có cụm LiDAR riêng, xác nhận trên cam07. Người đứng trên vỉa hè cao hơn mặt đường khoảng 0.2 m; không dịch hộp theo percentile đường."
+s05f07,7258,E2,R_DAY,pending_bad_ground_estimate,"Ground -0.470 m nằm trên vùng cây, đường thật bị che; giữ MPV thật và z/h nguồn, chuyển L4-K1-07."
+s05f07,7266,E1,R_YAW_PCA,not_confirmed_front_face_PCA,"Cụm điểm tập trung trên mặt trước cabin ngang; cam09 xác nhận đầu xe -y. Giữ yaw, không xoay theo PCA mặt trước."

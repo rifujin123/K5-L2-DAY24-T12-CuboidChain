@@ -4,7 +4,9 @@
 - **Bộ snapshot khóa (v1):** `ket-qua/snapshots/r2_L1_K2.csv` .. `r2_L5_K2.csv`
 - **Mốc commit / seed lấy mẫu:** `f36c946-v1-locked` / seed `2412`
 - **Guideline áp dụng:** `guideline_v1.md`
-- **Quyết định lô:** **Release**
+- **Quyết định bộ đang làm lại:** **Hold** — K1 L4 mới ngày 10/12/2026 còn 8 nhóm ca chờ và chưa có K2 độc lập.
+
+Đã thay bản K1 L4 bằng kết quả có trợ lý AI hỗ trợ trên task 40 / job 43, còn 86 hộp; xem [báo cáo](l4-k1-20261210/K1-report.md). Các số liệu và chữ ký ở mục 1–3 dưới đây thuộc lần khóa v1 cũ, khi đó quyết định là Release; chưa xác nhận cho phiên L4 mới. Cần phân xử, kiểm K2 và nghiệm thu lại trước khi chốt bộ đang làm lại.
 
 ## 1. Tổng hợp mẫu cuboid (`qc5.csv`)
 

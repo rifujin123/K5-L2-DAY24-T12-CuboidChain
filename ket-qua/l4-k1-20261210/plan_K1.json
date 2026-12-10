@@ -1,0 +1,871 @@
+{
+  "task_id": 40,
+  "job_id": 43,
+  "updates": {
+    "6354": {
+      "frame": "s02f25",
+      "changes": {
+        "yaw": 4.689092653589793,
+        "z": -0.7549,
+        "h": 1.9,
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E1",
+          "level": "nang",
+          "note": "cam09: SUV trắng phía sau Audi lộ kính lái/lưới tản nhiệt, đầu hướng -y; yaw nguồn hướng +y. Xoay 180 độ."
+        },
+        {
+          "code": "E2",
+          "level": "chinh",
+          "note": "Side LiDAR: đáy cũ -1.269 m, đường khoảng -1.755 m, hở 0.486 m. Nới chiều cao xuống mặt đường, giữ đỉnh theo điểm mái."
+        },
+        {
+          "code": "E3",
+          "level": "chinh",
+          "note": "SUV trên cam09: chiều cao 1.470 m cắt phần bánh/thân dưới; ước lượng đủ thân 1.90 m theo mái và đường."
+        },
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam08/cam09: xe gần hơn che một phần đáng kể vật phía sau."
+        }
+      ]
+    },
+    "6373": {
+      "frame": "s03f08",
+      "changes": {
+        "class": "Truck",
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E4",
+          "level": "chinh",
+          "note": "cam01/cam03: van có quảng cáo dịch vụ chở hàng; gán Truck theo R-T12-05, giữ hình học."
+        },
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam05/cam09: hàng xe gần hơn che một phần cabin/thân/bánh."
+        }
+      ]
+    },
+    "6380": {
+      "frame": "s03f08",
+      "changes": {
+        "class": "Truck",
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E4",
+          "level": "chinh",
+          "note": "cam05/cam09: van mui cao, h=2.264 m vượt khung Car 2.1 m; đổi Truck theo R-T12-05."
+        },
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam05/cam09: hàng xe gần hơn che một phần cabin/thân/bánh."
+        }
+      ]
+    },
+    "6376": {
+      "frame": "s03f08",
+      "changes": {
+        "z": -0.9218,
+        "h": 1.95,
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E2",
+          "level": "chinh",
+          "note": "Side LiDAR có điểm đường khoảng -1.947 m; đáy nguồn -1.549 m hở 0.398 m. Giữ đỉnh mái, phủ thân dưới bị Mercedes gần che."
+        },
+        {
+          "code": "E3",
+          "level": "chinh",
+          "note": "Thân dưới bị che: h 1.590 m không phủ từ mái tới đường; nới h=1.95 m theo Side."
+        },
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam05/cam09: hàng xe gần hơn che một phần cabin/thân/bánh."
+        }
+      ]
+    },
+    "6382": {
+      "frame": "s03f08",
+      "changes": {
+        "z": -0.7821,
+        "h": 1.8,
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E2",
+          "level": "chinh",
+          "note": "cam07 và Side: bánh xe bị hàng cây che; đáy cũ cao hơn đường khoảng 0.50 m. Nới hộp xuống đường, giữ gần nguyên đỉnh mũ."
+        },
+        {
+          "code": "E3",
+          "level": "chinh",
+          "note": "Hộp phải gộp người và toàn xe máy; h=1.391 m bỏ phần bánh dưới hàng cây. Nới h=1.80 m."
+        },
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam07: cây, bồn hoa hoặc cột che phần chân/bánh xe."
+        }
+      ]
+    },
+    "6394": {
+      "frame": "s04f36",
+      "changes": {
+        "w": 2.75,
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E3",
+          "level": "chinh",
+          "note": "Top LiDAR và cam03: chiều rộng nguồn 3.018 m vượt khung Truck (2.6 m +15%); thu về 2.75 m theo mặt cabin, giữ tâm/dài/cao."
+        },
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam05/cam06: lan can phân cách che một phần thân/bánh."
+        }
+      ]
+    },
+    "6401": {
+      "frame": "s05f07",
+      "changes": {
+        "z": -0.8321,
+        "h": 1.9,
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E2",
+          "level": "chinh",
+          "note": "cam09/Side: MPV bị cây che thân dưới, đáy nguồn -1.385 m cao hơn đường khoảng -1.832 m. Hộp mới giữ mái, đáy -1.782 m."
+        },
+        {
+          "code": "E3",
+          "level": "chinh",
+          "note": "MPV trên cam09: h 1.512 m chỉ phủ phần lộ trên hàng cây; nới h 1.90 m theo mái và mặt đường."
+        },
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam05/cam09: hàng cây phân cách che thân dưới hoặc phần lớn vật."
+        }
+      ]
+    },
+    "6415": {
+      "frame": "s05f07",
+      "changes": {
+        "w": 2.75,
+        "h": 3.5,
+        "z": 0.0712
+      },
+      "evidence": [
+        {
+          "code": "E3",
+          "level": "chinh",
+          "note": "cam09: mui cabin xe tải xanh nằm trên hộp cũ; w=3.222 m quá rộng, h=2.673 m quá thấp. Sửa w=2.75, h=3.50 m; giữ đáy -1.679 m và yaw theo đầu xe."
+        }
+      ]
+    },
+    "6432": {
+      "frame": "s05f29",
+      "changes": {
+        "class": "Truck",
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E4",
+          "level": "chinh",
+          "note": "cam09: van chở hàng với hai cửa sau, không phải sedan/SUV/MPV chở khách; đổi Truck. Kích thước phần bị cây che chuyển K2 xác nhận."
+        },
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam05/cam06/cam09: hàng cây che phần đáng kể thân/bánh; giữ đủ kích thước ước lượng."
+        }
+      ]
+    },
+    "6346": {
+      "frame": "s02f25",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam05/cam09: lan can phân cách che phần đáng kể thân/bánh xe."
+        }
+      ]
+    },
+    "6347": {
+      "frame": "s02f25",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam05/cam09: lan can phân cách che phần đáng kể thân/bánh xe."
+        }
+      ]
+    },
+    "6351": {
+      "frame": "s02f25",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam05/cam09: lan can phân cách che phần đáng kể thân/bánh xe."
+        }
+      ]
+    },
+    "6348": {
+      "frame": "s02f25",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam08/cam09: xe gần hơn che một phần đáng kể vật phía sau."
+        }
+      ]
+    },
+    "6356": {
+      "frame": "s02f25",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam08/cam09: xe gần hơn che một phần đáng kể vật phía sau."
+        }
+      ]
+    },
+    "6349": {
+      "frame": "s02f25",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam09: xe xa và lan can che phần thân dưới."
+        }
+      ]
+    },
+    "6350": {
+      "frame": "s02f25",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam09: xe xa và lan can che phần thân dưới."
+        }
+      ]
+    },
+    "6358": {
+      "frame": "s02f25",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam06/cam09: cây và gốc cây che một phần chân/thân người."
+        }
+      ]
+    },
+    "6360": {
+      "frame": "s02f37",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam09: lan can hoặc xe phía trước che thân dưới."
+        }
+      ]
+    },
+    "6361": {
+      "frame": "s02f37",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam09: lan can hoặc xe phía trước che thân dưới."
+        }
+      ]
+    },
+    "6364": {
+      "frame": "s02f37",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam09: lan can hoặc xe phía trước che thân dưới."
+        }
+      ]
+    },
+    "6363": {
+      "frame": "s02f37",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam09: vật xa bị xe gần hơn che một phần."
+        }
+      ]
+    },
+    "6368": {
+      "frame": "s02f37",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam09: vật xa bị xe gần hơn che một phần."
+        }
+      ]
+    },
+    "6365": {
+      "frame": "s02f37",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam07/cam08: người thứ hai bị người đi bên cạnh che một phần; hai cụm LiDAR riêng, giữ cả hai hộp."
+        }
+      ]
+    },
+    "6372": {
+      "frame": "s03f08",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam05/cam09: hàng xe gần hơn che một phần cabin/thân/bánh."
+        }
+      ]
+    },
+    "6374": {
+      "frame": "s03f08",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam05/cam09: hàng xe gần hơn che một phần cabin/thân/bánh."
+        }
+      ]
+    },
+    "6377": {
+      "frame": "s03f08",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam05/cam09: hàng xe gần hơn che một phần cabin/thân/bánh."
+        }
+      ]
+    },
+    "6378": {
+      "frame": "s03f08",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam05/cam09: hàng xe gần hơn che một phần cabin/thân/bánh."
+        }
+      ]
+    },
+    "6379": {
+      "frame": "s03f08",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam07: cây, bồn hoa hoặc cột che phần chân/bánh xe."
+        }
+      ]
+    },
+    "6381": {
+      "frame": "s03f08",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam07: cây, bồn hoa hoặc cột che phần chân/bánh xe."
+        }
+      ]
+    },
+    "6383": {
+      "frame": "s04f36",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam05/cam06: lan can phân cách che một phần thân/bánh."
+        }
+      ]
+    },
+    "6387": {
+      "frame": "s04f36",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam05/cam06: lan can phân cách che một phần thân/bánh."
+        }
+      ]
+    },
+    "6395": {
+      "frame": "s04f36",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam05/cam06: lan can phân cách che một phần thân/bánh."
+        }
+      ]
+    },
+    "6389": {
+      "frame": "s04f36",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam03/cam09: xe gần hơn che phần đáng kể vật phía sau."
+        }
+      ]
+    },
+    "6392": {
+      "frame": "s04f36",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam03/cam09: xe gần hơn che phần đáng kể vật phía sau."
+        }
+      ]
+    },
+    "6393": {
+      "frame": "s04f36",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam03/cam09: xe gần hơn che phần đáng kể vật phía sau."
+        }
+      ]
+    },
+    "6396": {
+      "frame": "s04f36",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam03/cam09: xe gần hơn che phần đáng kể vật phía sau."
+        }
+      ]
+    },
+    "6407": {
+      "frame": "s05f07",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam05/cam09: hàng cây phân cách che thân dưới hoặc phần lớn vật."
+        }
+      ]
+    },
+    "6409": {
+      "frame": "s05f07",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam05/cam09: hàng cây phân cách che thân dưới hoặc phần lớn vật."
+        }
+      ]
+    },
+    "6414": {
+      "frame": "s05f07",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam05/cam09: hàng cây phân cách che thân dưới hoặc phần lớn vật."
+        }
+      ]
+    },
+    "6406": {
+      "frame": "s05f07",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam06/cam07/cam08/cam09: xe gần hơn hoặc người/xe bên cạnh che một phần vật."
+        }
+      ]
+    },
+    "6410": {
+      "frame": "s05f07",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam06/cam07/cam08/cam09: xe gần hơn hoặc người/xe bên cạnh che một phần vật."
+        }
+      ]
+    },
+    "6412": {
+      "frame": "s05f07",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam06/cam07/cam08/cam09: xe gần hơn hoặc người/xe bên cạnh che một phần vật."
+        }
+      ]
+    },
+    "6413": {
+      "frame": "s05f07",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam06/cam07/cam08/cam09: xe gần hơn hoặc người/xe bên cạnh che một phần vật."
+        }
+      ]
+    },
+    "6416": {
+      "frame": "s05f07",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam06/cam07/cam08/cam09: xe gần hơn hoặc người/xe bên cạnh che một phần vật."
+        }
+      ]
+    },
+    "6418": {
+      "frame": "s05f07",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam03/cam06/cam07/cam08/cam09: xe gần hơn hoặc người/xe bên cạnh che một phần vật."
+        }
+      ]
+    },
+    "6419": {
+      "frame": "s05f29",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam05/cam06/cam09: hàng cây che phần đáng kể thân/bánh; giữ đủ kích thước ước lượng."
+        }
+      ]
+    },
+    "6422": {
+      "frame": "s05f29",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam05/cam06/cam09: hàng cây che phần đáng kể thân/bánh; giữ đủ kích thước ước lượng."
+        }
+      ]
+    },
+    "6426": {
+      "frame": "s05f29",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam05/cam06/cam09: hàng cây che phần đáng kể thân/bánh; giữ đủ kích thước ước lượng."
+        }
+      ]
+    },
+    "6430": {
+      "frame": "s05f29",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam05/cam06/cam09: hàng cây che phần đáng kể thân/bánh; giữ đủ kích thước ước lượng."
+        }
+      ]
+    },
+    "6431": {
+      "frame": "s05f29",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam05/cam06/cam09: hàng cây che phần đáng kể thân/bánh; giữ đủ kích thước ước lượng."
+        }
+      ]
+    },
+    "6423": {
+      "frame": "s05f29",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam03/cam09: hàng xe gần hơn che một phần vật xa."
+        }
+      ]
+    },
+    "6425": {
+      "frame": "s05f29",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam03/cam09: hàng xe gần hơn che một phần vật xa."
+        }
+      ]
+    },
+    "6427": {
+      "frame": "s05f29",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam03/cam09: hàng xe gần hơn che một phần vật xa."
+        }
+      ]
+    },
+    "6429": {
+      "frame": "s05f29",
+      "changes": {
+        "occluded": 1
+      },
+      "evidence": [
+        {
+          "code": "E8",
+          "level": "nhe",
+          "note": "cam01/cam03/cam09: hàng xe gần hơn che một phần vật xa."
+        }
+      ]
+    }
+  },
+  "deletes": {
+    "6428": {
+      "frame": "s05f29",
+      "kind": "error",
+      "code": "E6",
+      "level": "chinh",
+      "evidence": "cam05/cam06/cam09: hộp ở x=7.12,y=5.35 m nằm trong dải cây phân cách; không có thân ô tô. Side chỉ có cụm thấp/cung quét, không phải vật Car. Phân biệt hộp 6426 xa hơn có cụm mặt bên dạng ô tô, được giữ."
+    },
+    "6397": {
+      "frame": "s04f36",
+      "kind": "scope",
+      "rule": "R-T12-02",
+      "distance_m": 51.06315507430806,
+      "evidence": "Tâm hộp ngoài phạm vi 50 m. Loại khỏi K1 theo R-T12-02; giữ nguyên hộp ở T nguồn và bản sao lưu; không ghi E6 hộp ma."
+    },
+    "6433": {
+      "frame": "s05f29",
+      "kind": "scope",
+      "rule": "R-T12-02",
+      "distance_m": 59.79890467786561,
+      "evidence": "Tâm hộp ngoài phạm vi 50 m. Loại khỏi K1 theo R-T12-02; giữ nguyên hộp ở T nguồn và bản sao lưu; không ghi E6 hộp ma."
+    }
+  },
+  "additions": [
+    {
+      "frame": "s02f25",
+      "class": "Pedestrian",
+      "x": -8.95,
+      "y": -2.92,
+      "z": -0.65,
+      "l": 0.65,
+      "w": 0.65,
+      "h": 1.7,
+      "yaw": 4.71238898038469,
+      "occluded": 1,
+      "code": "E5",
+      "level": "nang",
+      "evidence": "cam07: người đẩy xe nôi phía sau bảng quảng cáo trạm xe buýt, chân lộ dưới bảng, trong 10 m. Điểm chiếu vào chân có cụm riêng x khoảng -8.9,y khoảng -2.9 m. Thêm Pedestrian bị che; không gán người mẫu in trên bảng. Chiều cao/yaw phần bị che cần K2 xác nhận."
+    }
+  ],
+  "pending": [
+    {
+      "frame": "s02f25",
+      "local_id": "",
+      "issue": "Người mới sau bảng quảng cáo: chỉ chân lộ; kiểm lại h=1.70 m và yaw 270 độ trên CVAT. Vị trí chân được đối chiếu camera/LiDAR, phần trên bị che hoàn toàn."
+    },
+    {
+      "frame": "s02f37",
+      "local_id": "6364",
+      "issue": "R_DAY=0.315 m sát ngưỡng; đường ít điểm và xe bị che. Giữ z/h, cần Side CVAT xác nhận mặt đường tại chân xe."
+    },
+    {
+      "frame": "s03f08",
+      "local_id": "6379,6381",
+      "issue": "Nhóm người/xe bên góc giao lộ trên cam03/cam07: giữ Cyclist áo vàng và Pedestrian có sẵn; cần đếm lại người đứng cạnh để tránh thiếu vật hoặc nhầm Pedestrian/Cyclist."
+    },
+    {
+      "frame": "s04f36",
+      "local_id": "",
+      "issue": "cam01/cam06 phía bên kia đường có người lái xe hai bánh xa ở khoảng x=12..18,y=-20..-40 m, chưa có hộp xác nhận. Cần tách cụm và bổ sung nếu tâm <=50 m theo R-T12-02."
+    },
+    {
+      "frame": "s05f07",
+      "local_id": "6413",
+      "issue": "Hộp Car xa x=0.18,y=-28.35 m chỉ 15 điểm, bị Lexus che. Yaw +95 độ nghi ngược hướng, nhưng ảnh hiện tại chưa tách được đầu/đuôi chắc chắn; giữ yaw và bật occluded, chuyển K2."
+    },
+    {
+      "frame": "s05f07",
+      "local_id": "6404",
+      "issue": "Van đỏ-trắng trên cam01/cam03 có cửa kính: cần xác nhận chở khách hay chở hàng trước khi đổi Car/Truck. Giữ Car và kích thước nguồn."
+    },
+    {
+      "frame": "s05f07",
+      "local_id": "6407",
+      "issue": "R_DAY=-1.041 m do vùng lân cận chủ yếu cây, đường bị che. cam09 có MPV thật, cụm LiDAR thân xe riêng. Giữ z/h, không dịch hộp theo nền ước lượng -0.470 m; cần K2 đo đường trực tiếp."
+    },
+    {
+      "frame": "s05f29",
+      "local_id": "6426,6432",
+      "issue": "6426 có cụm mặt bên dạng ô tô nhưng camera bị hàng cây che; giữ và bật occluded. 6432 là van chở hàng, đã đổi Truck; phần bánh và nền bị che, cần xác nhận đủ l/h và đáy trước khi chốt."
+    }
+  ],
+  "review_method": "AI-assisted camera/LiDAR review requested by PDManh23; no independent human sign-off"
+}

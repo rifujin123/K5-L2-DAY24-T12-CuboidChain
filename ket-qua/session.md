@@ -47,3 +47,11 @@
   - `L3 (Derr)`: Task `#43` (`D14-DAY24-T12-L3-A`, 56 hộp r0)
   - `L4 (viewer1102)`: Task `#44` (`D14-DAY24-T12-L4-A`, 94 hộp r0)
   - `L5 (PDManh23)`: Task `#45` (`D14-DAY24-T12-L5-A`, 93 hộp r0)
+
+### L4 · Bản sao local phục vụ K1 · 10/12/2026
+
+- Theo yêu cầu trực tiếp của `PDManh23`, nhập T của `viewer1102` từ commit `8f4655c3d1f800bbef0ae51815bde27d6670878b` (88 hộp) vào Task `#40`, Job `#43`, tên `DAY24-T12-L4-K1-PDManh23`. Đây là bản sao local có ánh xạ ID, không phải task gốc trên máy tác giả.
+- Trợ lý AI đối chiếu camera/LiDAR theo yêu cầu người dùng: sửa 54 hộp, xóa 1 hộp ma, loại 2 hộp ngoài 50 m, thêm 1 người đi bộ; đã lưu và xuất K1 còn 86 hộp. T nguồn giữ nguyên. Chưa có xác nhận kiểm độc lập của người, còn 8 nhóm ca chờ.
+- Hồ sơ: [báo cáo K1](l4-k1-20261210/K1-report.md), [snapshot và ánh xạ ID](l4-k1-20261210/README.md), [các ca chờ](l4-k1-20261210/pending_K1.csv). Canonical `snapshots/r1_L4_K1.csv` dùng ID T nguồn cho các hộp giữ lại; bản xuất với ID CVAT nằm riêng.
+- Đã thay riêng các dòng audit L4/K1 cũ bằng nhật ký phiên mới, giữ bản cũ trong thư mục hồ sơ. K2 L4 hiện có chưa áp dụng cho task 40. Tiếp theo `quangts2531` kiểm K2 sau khi phân xử các ca chờ; trạng thái bộ đang làm lại là **Hold**, cần nghiệm thu lại trước Release.
+- Nhánh bàn giao riêng: `Payjack123:l4-k1-pdmanh23-20261210`. Phiên L5 mới được bàn giao riêng qua [PR #7](https://github.com/rifujin123/K5-L2-DAY24-T12-CuboidChain/pull/7).
