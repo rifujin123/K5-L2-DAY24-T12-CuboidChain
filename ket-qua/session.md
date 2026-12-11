@@ -47,3 +47,11 @@
   - `L3 (Derr)`: Task `#43` (`D14-DAY24-T12-L3-A`, 56 hộp r0)
   - `L4 (viewer1102)`: Task `#44` (`D14-DAY24-T12-L4-A`, 94 hộp r0)
   - `L5 (PDManh23)`: Task `#45` (`D14-DAY24-T12-L5-A`, 93 hộp r0)
+
+### L3 · Rà K2 có trợ lý AI hỗ trợ · 11/12/2026
+
+- Theo yêu cầu kiểm tiếp của `PDManh23`, lấy K1 L3 mới nhất của `viewer1102` tại commit `15ad0ded2639be9f61f21098a76616f679263d37` (52 hộp), sau T của `Derr` tại commit `d04375c7af744647b1c93920a5e32d1bb53549df` (45 hộp).
+- Tạo bản sao local Task `#41`, Job `#44`, tên `DAY24-T12-L3-K2-PDManh23`, giữ nguyên nhãn khi nhập và ghi ánh xạ 52 ID. ID này là trên máy người dùng, khác các task gốc trên máy tác giả trong bảng lịch sử phía trên.
+- Đã rà sáu frame bằng bảy camera/frame và LiDAR, sửa 4 hộp, giữ nguyên 48 hộp còn lại; K2 vẫn 52 hộp, không thêm/xóa hay đổi cờ che khuất. Audit lượt 3 có 7 dòng: 5 đã áp dụng, 2 E3 chưa sửa. Còn 10 nhóm ca chờ, chưa có chữ ký kiểm độc lập của người.
+- Hồ sơ: [báo cáo K2](l3-k2-20261211/K2-report.md), [snapshot/ánh xạ ID](l3-k2-20261211/README.md), [audit](l3-k2-20261211/audit_log_K2.csv), [các ca chờ](l3-k2-20261211/pending_K2.csv). T, K1 và các audit ngoài L3/K2 giữ nguyên.
+- Nhánh bàn giao `Payjack123:l3-k2-pdmanh23-20261211`; trạng thái **Hold** tới khi xác nhận các ca chờ và nghiệm thu lại. PR L4 và L5 trước đó là các phiên bàn giao riêng.

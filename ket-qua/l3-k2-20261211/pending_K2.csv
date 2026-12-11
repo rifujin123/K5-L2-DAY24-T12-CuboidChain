@@ -1,0 +1,11 @@
+case_id,frame,source_K1_ids,local_CVAT_ids,status,issue
+L3-K2-01,s01f15,7649,6442,pending_author_or_coach_review,"Bus 7649 có cờ PCA; điểm tập trung ở mặt sau, không xoay theo PCA. Chiều dài 8.689 m gần ngưỡng thấp Bus, phần đầu bị che; cần kiểm lại đủ chiều dài, giữ nguyên K1."
+L3-K2-02,s01f15,,,pending_author_or_coach_review,cam09 còn xe ở nền phía sau; cần xác định tâm trong hay ngoài 50 m trước khi kết luận E5. Không tự thêm từ ảnh 2D.
+L3-K2-03,s01f51,"7659,7660","6452,6453",pending_author_or_coach_review,"Car 7659/7660 có hướng nghi sai nhưng gần như bị hàng xe che; 45/16 điểm. Giữ yaw, không suy đầu xe chỉ từ hướng làn."
+L3-K2-04,s01f51,"7658,7690,7691","6451,6459,6460",pending_author_or_coach_review,Nhóm người tại giao lộ cam01/cam03/cam07: cần xác nhận Pedestrian/Cyclist và phạm vi gộp xe. Hai hộp 7690/7691 dài 1.883 m được ghi E3 chưa sửa; không xóa người hay thu hộp khi tư thế chưa rõ.
+L3-K2-05,s01f51,7689,6458,pending_author_or_coach_review,Footprint Pedestrian 7689 đã sửa theo thân; giữ z/h vì nền vỉa hè và chân bị cây/xe đạp che. Cờ R_DAY chưa đủ chứng minh cần hạ hộp.
+L3-K2-06,s02f00,7668,6465,pending_author_or_coach_review,"Car 7668 ở trước xe cảm biến có yaw +89.5 độ nghi ngược đầu, chỉ 23 điểm và bị xe gần che; chưa thấy đủ đầu/đuôi để sửa."
+L3-K2-07,s02f00,7692,6467,pending_author_or_coach_review,"Car 7692 có ảnh xe thật rõ trên cam09; giữ hộp dù cờ R_DAY=-0.999 m và GROUND_GHOST. Nền percentile nằm trên cây, không dùng làm căn cứ xóa hay dịch z."
+L3-K2-08,s03f27,7681,6478,pending_author_or_coach_review,Bus 7681 đã sửa chiều rộng/tâm theo mặt sau và mặt bên thật. Dài 14.50 m và cao 4.00 m còn gồm điểm nhà chờ/phần mái khó tách; cần đo trực tiếp phần trước/mái trước khi chốt đủ kích thước.
+L3-K2-09,s04f50,,,pending_author_or_coach_review,"cam03 có Car bạc chưa gán hộp ở xa: điểm mặt sau khoảng y=-48.7..-49.9 m, tâm ước lượng có thể ngoài 50 m khi tính đủ dài xe. Chưa kết luận E5; cần xác nhận ranh giới tâm 50 m."
+L3-K2-10,all_six_L3_frames,,,pending_author_or_coach_review,"Một số vật bị lan can, xe hoặc cây che nhưng occluded=0. Giữ cờ nguồn; ngưỡng 15–20% chưa được xác nhận độc lập nên không ghi hàng loạt E8."

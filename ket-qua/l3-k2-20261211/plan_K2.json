@@ -1,0 +1,145 @@
+{
+  "task_id": 41,
+  "job_id": 44,
+  "updates": {
+    "6438": {
+      "frame": "s01f15",
+      "changes": {
+        "yaw": 4.725392653589793
+      },
+      "evidence": [
+        {
+          "code": "E1",
+          "level": "nang",
+          "origin": "T",
+          "note": "[R-T12-03] cam09 thấy rõ đèn trước/lưới tản nhiệt Car sau xe cảm biến, đầu hướng -y; yaw K1 90.7 độ hướng +y. Xoay 180 độ, giữ toàn bộ vị trí/kích thước. T ID 4838 có cùng tâm và yaw nên lỗi hướng này đã hiện diện trong T."
+        }
+      ]
+    },
+    "6455": {
+      "frame": "s01f51",
+      "changes": {
+        "class": "Truck"
+      },
+      "evidence": [
+        {
+          "code": "E4",
+          "level": "chinh",
+          "origin": "K1",
+          "note": "[R-T12-05] cam01/cam03 thấy van mui cao, K1 h=2.215 m > khung Car 2.1 m; w=2.159 m cũng >2.1 m. Đổi Truck theo quy tắc hiện hành, giữ hình học. Đây là nhận định trên K1 sau khi K1 nới hình học; chưa quy lỗi thao tác cho tác giả T."
+        }
+      ]
+    },
+    "6458": {
+      "frame": "s01f51",
+      "changes": {
+        "x": -9.3,
+        "y": -6.95,
+        "l": 0.65,
+        "w": 0.95
+      },
+      "evidence": [
+        {
+          "code": "E3",
+          "level": "chinh",
+          "origin": "K1",
+          "note": "[R-T12-05/R-T12-06] Pedestrian đứng cạnh xe đạp trên cam07/cam01: l=1.128,w=1.310 m đều vượt max 1.035 m của Pedestrian (0.9+15%). Hộp cũ bao cả xe đạp bên cạnh. Cụm thân ở z>-1 m có x q05..95=-9.446..-9.130, y=-7.330..-6.596 m (219 điểm). Thu footprint về l=.65,w=.95 m và căn tâm x=-9.30,y=-6.95; giữ z/h vì chân bị cây che."
+        }
+      ]
+    },
+    "6478": {
+      "frame": "s03f27",
+      "changes": {
+        "x": -5.9,
+        "w": 2.8
+      },
+      "evidence": [
+        {
+          "code": "E3",
+          "level": "chinh",
+          "origin": "K1",
+          "note": "[R-T12-05] Bus K1 w=4.141 m vượt max 3.565 m (3.1+15%). Đối chiếu cam03: 278 điểm chiếu vào mặt sau thật có x=-7.095..-4.678 m; mặt bên 64 điểm x=-5.003..-4.498 m. Hộp cũ bao thêm vùng nhà chờ. Dùng w=2.80 m, tâm x=-5.90 m, giữ y/z/l/h/yaw; dài/cao vẫn chuyển phân xử vì phần trước và mái khó tách."
+        },
+        {
+          "code": "E7",
+          "level": "chinh",
+          "origin": "K1",
+          "note": "[R-T12-06] Căn lại theo mặt sau và mặt bên Bus trên cam03/LiDAR: tâm x từ -6.484 về -5.900 m, lệch 0.584 m >0.30 m; sửa đồng thời footprint rộng quá mức."
+        }
+      ]
+    }
+  },
+  "deletes": {},
+  "additions": [],
+  "unfixed": [
+    {
+      "local_id": "6459",
+      "frame": "s01f51",
+      "code": "E3",
+      "level": "chinh",
+      "origin": "K1",
+      "note": "[CHO_PHAN_XU][R-T12-05/R-T12-06] Hộp đang gán Pedestrian nhưng l=1.883 m > max 1.035 m. Cụm người/xe bị cây/cột che, chưa xác định chắc người đi bộ hay đang ngồi lái để thu hộp hoặc đổi lớp; giữ nguyên K1 và chuyển tác giả/Coach phân xử."
+    },
+    {
+      "local_id": "6460",
+      "frame": "s01f51",
+      "code": "E3",
+      "level": "chinh",
+      "origin": "K1",
+      "note": "[CHO_PHAN_XU][R-T12-05/R-T12-06] Hộp đang gán Pedestrian nhưng l=1.883 m > max 1.035 m. Cụm người/xe bị cây/cột che, chưa xác định chắc người đi bộ hay đang ngồi lái để thu hộp hoặc đổi lớp; giữ nguyên K1 và chuyển tác giả/Coach phân xử."
+    }
+  ],
+  "pending": [
+    {
+      "frame": "s01f15",
+      "local_ids": "6442",
+      "issue": "Bus 7649 có cờ PCA; điểm tập trung ở mặt sau, không xoay theo PCA. Chiều dài 8.689 m gần ngưỡng thấp Bus, phần đầu bị che; cần kiểm lại đủ chiều dài, giữ nguyên K1."
+    },
+    {
+      "frame": "s01f15",
+      "local_ids": "",
+      "issue": "cam09 còn xe ở nền phía sau; cần xác định tâm trong hay ngoài 50 m trước khi kết luận E5. Không tự thêm từ ảnh 2D."
+    },
+    {
+      "frame": "s01f51",
+      "local_ids": "6452,6453",
+      "issue": "Car 7659/7660 có hướng nghi sai nhưng gần như bị hàng xe che; 45/16 điểm. Giữ yaw, không suy đầu xe chỉ từ hướng làn."
+    },
+    {
+      "frame": "s01f51",
+      "local_ids": "6451,6459,6460",
+      "issue": "Nhóm người tại giao lộ cam01/cam03/cam07: cần xác nhận Pedestrian/Cyclist và phạm vi gộp xe. Hai hộp 7690/7691 dài 1.883 m được ghi E3 chưa sửa; không xóa người hay thu hộp khi tư thế chưa rõ."
+    },
+    {
+      "frame": "s01f51",
+      "local_ids": "6458",
+      "issue": "Footprint Pedestrian 7689 đã sửa theo thân; giữ z/h vì nền vỉa hè và chân bị cây/xe đạp che. Cờ R_DAY chưa đủ chứng minh cần hạ hộp."
+    },
+    {
+      "frame": "s02f00",
+      "local_ids": "6465",
+      "issue": "Car 7668 ở trước xe cảm biến có yaw +89.5 độ nghi ngược đầu, chỉ 23 điểm và bị xe gần che; chưa thấy đủ đầu/đuôi để sửa."
+    },
+    {
+      "frame": "s02f00",
+      "local_ids": "6467",
+      "issue": "Car 7692 có ảnh xe thật rõ trên cam09; giữ hộp dù cờ R_DAY=-0.999 m và GROUND_GHOST. Nền percentile nằm trên cây, không dùng làm căn cứ xóa hay dịch z."
+    },
+    {
+      "frame": "s03f27",
+      "local_ids": "6478",
+      "issue": "Bus 7681 đã sửa chiều rộng/tâm theo mặt sau và mặt bên thật. Dài 14.50 m và cao 4.00 m còn gồm điểm nhà chờ/phần mái khó tách; cần đo trực tiếp phần trước/mái trước khi chốt đủ kích thước."
+    },
+    {
+      "frame": "s04f50",
+      "local_ids": "",
+      "issue": "cam03 có Car bạc chưa gán hộp ở xa: điểm mặt sau khoảng y=-48.7..-49.9 m, tâm ước lượng có thể ngoài 50 m khi tính đủ dài xe. Chưa kết luận E5; cần xác nhận ranh giới tâm 50 m."
+    },
+    {
+      "frame": "all_six_L3_frames",
+      "local_ids": "",
+      "issue": "Một số vật bị lan can, xe hoặc cây che nhưng occluded=0. Giữ cờ nguồn; ngưỡng 15–20% chưa được xác nhận độc lập nên không ghi hàng loạt E8."
+    }
+  ],
+  "independent_human_signoff": false
+}

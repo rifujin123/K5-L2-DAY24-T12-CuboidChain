@@ -1,0 +1,21 @@
+stage,frame,box_id,ma_loi,luat,status,note
+K1,s01f15,7649,E1,R_YAW_PCA,not_confirmed_end_face,"Mặt sau Bus chiếm cụm điểm, PCA không đo chắc trục thân; giữ yaw, chiều dài chờ xác nhận."
+K1,s01f51,7663,E6,R_PTS,retained_camera_confirmed,Chỉ 3 điểm vì xe gần che; camera thấy xe thật. Không tính hộp ma từ số điểm.
+K1,s01f51,7663,E1,R_YAW_PCA,not_confirmed_sparse,Cụm 3 điểm trong hộp và ROI lẫn hàng xe không đủ xác nhận hướng; giữ yaw.
+K1,s01f51,7689,E2,R_DAY,pending_ground_under_occlusion,Chân và vỉa hè bị cây/xe đạp che; giữ z/h. Chỉ footprint được sửa theo cụm thân.
+K1,s01f51,7689,E3,R_SIZE,fixed_footprint,Footprint Pedestrian 1.128x1.310 m vượt max 1.035; K2 sửa .65x.95 m theo cụm thân và camera.
+K1,s01f51,7690,E3,R_SIZE,pending_class_and_extent,"Dài 1.883 m vượt lớp Pedestrian; chưa rõ tư thế người/xe, E3 chưa sửa."
+K1,s01f51,7691,E2,R_DAY,pending_ground_under_occlusion,"Mặt nền và chân bị cây/cột che, không dịch z theo percentile khi chưa xác định nền tại chân."
+K1,s01f51,7691,E3,R_SIZE,pending_class_and_extent,"Dài 1.883 m vượt lớp Pedestrian; cần xác nhận lớp và phạm vi, E3 chưa sửa."
+K1,s02f00,7692,E2,R_DAY,not_confirmed_vegetation_ground,"Có xe thật trên cam09, nền percentile nằm ở cây. Giữ z/h thay vì dịch theo ground ước lượng."
+K1,s02f00,7692,E6,R_GROUND_GHOST,retained_camera_confirmed,"cam09 thấy rõ nóc/cửa xe sau cây, có 315 điểm. Không xóa như hộp ma."
+K1,s03f27,7681,E3,R_SIZE,fixed_width_pending_other_extents,Rộng 4.141 m vượt max Bus 3.565 m; sửa 2.80 m và tâm x theo thân xe thật. Dài/cao còn chờ.
+K2,s01f15,7649,E1,R_YAW_PCA,not_confirmed_end_face,"Mặt sau Bus chiếm cụm điểm, PCA không đo chắc trục thân; giữ yaw, chiều dài chờ xác nhận."
+K2,s01f51,7663,E6,R_PTS,retained_camera_confirmed,Chỉ 3 điểm vì xe gần che; camera thấy xe thật. Không tính hộp ma từ số điểm.
+K2,s01f51,7663,E1,R_YAW_PCA,not_confirmed_sparse,Cụm 3 điểm trong hộp và ROI lẫn hàng xe không đủ xác nhận hướng; giữ yaw.
+K2,s01f51,7689,E2,R_DAY,pending_ground_under_occlusion,Chân và vỉa hè bị cây/xe đạp che; giữ z/h. Chỉ footprint được sửa theo cụm thân.
+K2,s01f51,7690,E3,R_SIZE,pending_class_and_extent,"Dài 1.883 m vượt lớp Pedestrian; chưa rõ tư thế người/xe, E3 chưa sửa."
+K2,s01f51,7691,E2,R_DAY,pending_ground_under_occlusion,"Mặt nền và chân bị cây/cột che, không dịch z theo percentile khi chưa xác định nền tại chân."
+K2,s01f51,7691,E3,R_SIZE,pending_class_and_extent,"Dài 1.883 m vượt lớp Pedestrian; cần xác nhận lớp và phạm vi, E3 chưa sửa."
+K2,s02f00,7692,E2,R_DAY,not_confirmed_vegetation_ground,"Có xe thật trên cam09, nền percentile nằm ở cây. Giữ z/h thay vì dịch theo ground ước lượng."
+K2,s02f00,7692,E6,R_GROUND_GHOST,retained_camera_confirmed,"cam09 thấy rõ nóc/cửa xe sau cây, có 315 điểm. Không xóa như hộp ma."

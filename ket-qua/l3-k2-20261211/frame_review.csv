@@ -1,0 +1,7 @@
+frame,input_boxes,output_boxes,camera_views,method,note
+s01f15,7,7,7,AI_visual_camera_LiDAR,"Đã xem 7 camera và LiDAR; sửa hướng Car 7645 theo cam09; giữ Bus có PCA mặt sau, xe nền/range chuyển chờ."
+s01f51,18,18,7,AI_visual_camera_LiDAR,"Đã xem 7 camera và LiDAR; đổi van 7662 thành Truck theo R-T12-05, thu footprint Pedestrian 7689; nhóm người/xe và xe bị che chuyển chờ. Giữ Car 7663 có 3 điểm vì ảnh xác nhận vật thật."
+s02f00,7,7,7,AI_visual_camera_LiDAR,Đã xem 7 camera và LiDAR; giữ toàn bộ 7 hộp. Car 7692 có xe thật trên ảnh nên không xóa theo GROUND_GHOST; nền cây không đủ để dịch đáy.
+s02f52,8,8,7,AI_visual_camera_LiDAR,"Đã xem 7 camera và LiDAR; giữ toàn bộ 8 hộp. Có vật bị lan can che nhưng chưa xác nhận ngưỡng occluded, không tự ghi E8."
+s03f27,3,3,7,AI_visual_camera_LiDAR,"Đã xem 7 camera và LiDAR; sửa chiều rộng/tâm Bus theo điểm chiếu vào thân thật, giữ hai Car. Dài/cao Bus chuyển xác nhận."
+s04f50,9,9,7,AI_visual_camera_LiDAR,"Đã xem 7 camera và LiDAR; giữ toàn bộ 9 hộp. Car bạc xa có tâm có thể ngoài 50 m, chưa kết luận thiếu E5."

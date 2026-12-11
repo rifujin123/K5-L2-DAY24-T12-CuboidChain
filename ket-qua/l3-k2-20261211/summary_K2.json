@@ -1,0 +1,50 @@
+{
+  "task_id": 41,
+  "job_id": 44,
+  "source_K1_commit": "15ad0ded2639be9f61f21098a76616f679263d37",
+  "source_T_count": 45,
+  "source_K1_count": 52,
+  "K2_count": 52,
+  "updated_boxes": 4,
+  "retained_boxes": 48,
+  "added": 0,
+  "deleted": 0,
+  "audit_rows": 7,
+  "audit_applied_rows": 5,
+  "audit_unfixed_rows": 2,
+  "audit_codes": {
+    "E1": 1,
+    "E4": 1,
+    "E3": 4,
+    "E7": 1
+  },
+  "classes": {
+    "Car": 40,
+    "Bus": 3,
+    "Pedestrian": 4,
+    "Truck": 1,
+    "Cyclist": 4
+  },
+  "frames": {
+    "s01f15": 7,
+    "s01f51": 18,
+    "s02f00": 7,
+    "s02f52": 8,
+    "s03f27": 3,
+    "s04f50": 9
+  },
+  "pending_groups": 10,
+  "source_T_sha256": "ec8fe498ae72ecaf088e7a977138768b2f198204aefb838154211c25610de125",
+  "source_K1_sha256": "0015df824f80910141c9aa440eaf5b1d3c6e145a9340c94fdd9cdfa2f61c7ecf",
+  "raw_K2_sha256": "4933f25a6e96547d36d34862379eca63c522a4ccacaddaa56846cf6664428e70",
+  "normalized_K2_sha256": "f7cebd34a81b2edf84c1ab56f75def58ae4db113739cb9b40a8fbb02312da85d",
+  "readback_verified": true,
+  "AI_assisted": true,
+  "independent_human_signoff": false,
+  "batch_decision": "Hold",
+  "script_flags_K1": 11,
+  "script_flags_K2": 9,
+  "source_and_export_hashes_verified": true,
+  "unrelated_audit_preserved": true,
+  "structure_check": "round-1"
+}

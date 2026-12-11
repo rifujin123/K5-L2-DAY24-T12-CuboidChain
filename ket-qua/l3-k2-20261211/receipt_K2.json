@@ -1,0 +1,18 @@
+{
+  "task_id": 41,
+  "job_id": 44,
+  "before": 52,
+  "after": 52,
+  "updated_ids": [
+    6438,
+    6455,
+    6458,
+    6478
+  ],
+  "added": 0,
+  "deleted": 0,
+  "all_other_48_shapes_unchanged": true,
+  "readback_verified": true,
+  "independent_human_signoff": false,
+  "plan_sha256": "86448d6f9df7a63a5b734043a7bd76a9fd1a6860e0d153c7e85f39437646f7c3"
+}
