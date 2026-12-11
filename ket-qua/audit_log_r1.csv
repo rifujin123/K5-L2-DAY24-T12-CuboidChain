@@ -21,11 +21,23 @@
 1,L1,s05f01,4518,Car,quangts2531,rifujin123,2,E4,chinh,co,T,[R-T12-05] xe tải nặng xanh lá bị gắn Car -> đổi Truck (cam09)
 1,L1,s05f01,4518,Truck,quangts2531,rifujin123,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.60 m ở Side view -> hạ/nâng về z_đáy=-1.72 m
 1,L1,s05f01,4518,Truck,quangts2531,rifujin123,2,E1,chinh,co,T,[R-T12-03] lệch hướng trục điểm LiDAR 88° ở Top view
-1,L1,s01f08,4437,Car,quangts2531,Derr,3,E2,chinh,co,K1,[R-T12-04] đáy lệch mặt đường +0.42 m ở Side view (K1 kéo nâng quá tay so với r1_L1_T)
-1,L1,s01f08,4440,Car,quangts2531,Derr,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.44 m ở Side view (K1 bỏ lọt)
-1,L1,s03f54,4464,Cyclist,quangts2531,Derr,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.43 m ở Side view (K1 bỏ lọt)
-1,L1,s05f01,4515,Car,quangts2531,Derr,3,E6,chinh,co,PL,[R-T12-02] hộp ma trên gốc cây và bụi rậm (cam01)
-1,L1,s05f01,4518,Truck,quangts2531,Derr,3,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=-0.08 m, dv=+0.45 m, K1 bỏ lọt)"
+1,L1,s01f08,4761,Truck,quangts2531,Derr,3,E8,nhe,co,T,[R-T12-01] xe tải bị che ~50% sau hàng cây đỏ trên cam05/cam09 nhưng occluded=0 (K1 bỏ lọt) -> bật 1
+1,L1,s02f55,4767,Car,quangts2531,Derr,3,E8,nhe,co,T,[R-T12-01] xe bị che ~40% phía sau #4763 và lan can trên cam05/cam09 nhưng occluded=0 (K1 bỏ lọt) -> bật 1
+1,L1,s03f54,4810,Bus,quangts2531,Derr,3,E3,chinh,co,K1,"[R-T12-05] cờ R_SIZE: hộp Bus K1 mới dựng 12.91x3.68x4.12 m vượt khung Bảng 4.3 (w<=3.1 m, h<=3.5 m, thừa 1.5 m ngang và 1.2 m nóc) -> thu về 11.60x2.68x3.05 m"
+1,L1,s03f54,4810,Bus,quangts2531,Derr,3,E7,chinh,co,K1,"[R-T12-06] tâm hộp Bus K1 đặt lệch 0.76 m so với cụm 4492 điểm LiDAR thân xe -> căn lại (16.7300, 2.1500, -0.3750)"
+1,L1,s03f54,4810,Bus,quangts2531,Derr,3,E8,nhe,co,K1,[R-T12-01] xe buýt bị che ~35% thân dưới sau hàng cây xanh trên cam05/cam06 nhưng K1 để occluded=0 -> bật 1
+1,L1,s03f54,4811,Bus,quangts2531,Derr,3,E2,chinh,co,K1,[R-T12-04] cờ R_DAY: đáy hộp Bus K1 dựng ở -2.38 m chìm -0.68 m (>0.30 m) dưới mặt đường -1.70 m -> nâng đáy về -1.70 m (z=-0.15 m)
+1,L1,s03f54,4811,Bus,quangts2531,Derr,3,E3,chinh,co,K1,[R-T12-05] cờ R_SIZE: hộp Bus K1 mới dựng 12.91x3.68x4.12 m vượt khung Bảng 4.3 -> thu về 11.60x2.75x3.10 m
+1,L1,s03f54,4811,Bus,quangts2531,Derr,3,E7,chinh,co,K1,"[R-T12-06] tâm hộp Bus K1 đặt lệch 0.86 m về phía sau mặt trước xe -> căn lại (2.7000, 36.6000, -0.1500) ôm đủ mặt trước"
+1,L1,s03f54,4811,Bus,quangts2531,Derr,3,E8,nhe,co,K1,[R-T12-01] xe buýt bị che ~45% phía sau Audi trắng #4772 trên cam09 nhưng K1 để occluded=0 -> bật 1
+1,L1,s03f54,,Car,quangts2531,Derr,3,E5,nang,co,T,"[R-T12-02] bổ sung ô tô dừng ngay trước Mercedes #4770 cách 18.1 m (46 điểm nóc/gương LiDAR, occluded=1, cam03, K1 bỏ lọt) -> ID mới 4816"
+1,L1,s04f16,4781,Car,quangts2531,Derr,3,E1,nang,co,T,"[R-T12-03] SUV đen Toyota RAV4 ngược đầu 180° (đèn pha bên trái +y, đèn hậu và lốp dự phòng bên phải -y trên cam06, K1 bỏ lọt) -> đảo yaw 4.7208 -> 1.5792"
+1,L1,s04f58,4798,Cyclist,quangts2531,Derr,3,E1,nang,co,T,"[R-T12-03] người đi xe đạp ngược đầu 180° (đi cùng chiều +y với #4799/#4800/#4801 trên cam06, K1 bỏ lọt) -> đảo yaw 4.7458 -> 1.6042"
+1,L1,s05f01,4804,Car,quangts2531,Derr,3,E8,nhe,co,T,[R-T12-01] xe bị che >75% sau hàng cây đỏ trên cam05/cam09 nhưng occluded=0 (K1 bỏ lọt) -> bật 1
+1,L1,s05f01,4812,Car,quangts2531,Derr,3,E2,chinh,co,K1,[R-T12-04] cờ R_DAY: đáy hộp K1 dựng ở -1.29 m hở +0.33 m (>0.30 m) so với mặt đường -1.62 m -> hạ về z=-0.88 m (z_đáy=-1.62 m)
+1,L1,s05f01,4812,Car,quangts2531,Derr,3,E8,nhe,co,K1,[R-T12-01] xe bị che >75% sau hàng cây đỏ trên cam05/cam06 nhưng K1 để occluded=0 -> bật 1
+1,L1,s05f01,4813,Car,quangts2531,Derr,3,E2,chinh,co,K1,[R-T12-04] cờ R_DAY: đáy hộp K1 dựng ở -1.27 m hở +0.43 m (>0.30 m) so với mặt đường -1.69 m -> hạ về z=-0.95 m (z_đáy=-1.69 m)
+1,L1,s05f01,4813,Car,quangts2531,Derr,3,E8,nhe,co,K1,[R-T12-01] xe bị che >85% sau hàng cây đỏ trên cam05/cam06 nhưng K1 để occluded=0 -> bật 1
 1,L2,s01f12,4687,Car,rifujin123,viewer1102,2,E1,nang,co,T,[R-T12-03] Góc yaw thay đổi 169.76° từ T sang K1 (>90°); người kiểm đã sửa (ID K1=7587).
 1,L2,s02f35,7634,Car,rifujin123,viewer1102,2,E5,chinh,co,T,[R-T12-02] K1 bổ sung hộp ID=7634 ở khoảng cách tâm 31.06 m; T bị thiếu đối tượng này.
 1,L2,s02f35,7635,Cyclist,rifujin123,viewer1102,2,E5,nang,co,T,[R-T12-02] K1 bổ sung hộp ID=7635 ở khoảng cách tâm 21.38 m; T bị thiếu đối tượng này.
