@@ -1,0 +1,3 @@
+# Keep exported bytes intact so the recorded SHA-256 values survive Git checkouts.
+*.csv -text
+*.json -text

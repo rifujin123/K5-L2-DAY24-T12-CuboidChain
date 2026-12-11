@@ -1,0 +1,19 @@
+{
+  "count_before": 93,
+  "count_after": 84,
+  "changed": 40,
+  "deleted": 14,
+  "added": 5,
+  "pending_groups": 8,
+  "flags": 11,
+  "flagged_boxes": 8,
+  "by_frame": {
+    "s01f25": 19,
+    "s01f28": 13,
+    "s02f36": 9,
+    "s03f14": 14,
+    "s04f06": 14,
+    "s05f22": 15
+  },
+  "sha256_T": "8c9110f4cc6e267dbf5e132a42203c4f9db8d297fa108452a481d8ec00309733"
+}

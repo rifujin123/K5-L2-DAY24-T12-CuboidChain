@@ -1,0 +1,9 @@
+case_id,lat,frame,box_id,trang_thai,van_de,nguoi_xac_minh
+L5-T-P01,L5,s01f25,6266,cho_phan_xu,"E5: sau khi bỏ Car sai, cần định vị chính xác hai người đi bộ và người lái xe máy trên cam08. Điểm chiếu thưa/lẫn cây, chưa dựng hộp chắc chắn.",
+L5-T-P02,L5,s01f28,,cho_phan_xu,E5: cam07/cam08 có người đứng cạnh xe máy và xe máy trắng sát vỉa hè; cần định vị/tách cụm điểm để bổ sung.,
+L5-T-P03,L5,s01f28,6282,cho_phan_xu,"E4/E7: Car xa gần nhóm xe hai bánh trên cam09, cần phân xử lớp và tâm khi bị che/thưa điểm.",
+L5-T-P04,L5,s02f36,6293,cho_phan_xu,Car phía xa bị xe đỏ gần hơn che trên cam06; cần xác nhận vật thật/lớp ở đúng khoảng cách trước khi xóa hoặc đổi lớp.,
+L5-T-P05,L5,s03f14,6305,cho_phan_xu,"Vật gần ranh giới 50 m bị nhiều xe che trên cam03, chỉ có 8 điểm trong hộp cũ; cần xác nhận lớp Car/Truck và phạm vi.",
+L5-T-P06,L5,s03f14,,cho_phan_xu,E5: rà thêm nhóm người/xe hai bánh ở ngã tư trong cam03; cần phân biệt vật trong/ngoài 50 m và tách các cụm điểm.,
+L5-T-P07,L5,s05f22,6336 6337 6338 6339,cho_phan_xu,Các hộp xa bị taxi gần hơn che trên cam05/cam06; không đủ bằng chứng để xóa hoặc đổi lớp chỉ từ cờ script. 6339 còn cờ kích thước/tâm.,
+L5-T-P08,L5,s05f22,6345,cho_phan_xu,"Cyclist mới thứ hai: camera xác nhận vật thật, nhưng trục PCA lệch hướng ước lượng từ camera; cần K1 kiểm lại yaw trên nhiều góc.",

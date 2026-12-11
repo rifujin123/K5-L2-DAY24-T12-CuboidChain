@@ -46,4 +46,13 @@
   - `L2 (rifujin123)`: Task `#42` (`D14-DAY24-T12-L2-A`, 69 hộp r0)
   - `L3 (Derr)`: Task `#43` (`D14-DAY24-T12-L3-A`, 56 hộp r0)
   - `L4 (viewer1102)`: Task `#44` (`D14-DAY24-T12-L4-A`, 94 hộp r0)
-  - `L5 (PDManh23)`: Task `#45` (`D14-DAY24-T12-L5-A`, 93 hộp r0)
+  - `L5 (PDManh23)`: làm mới ngày 10/12/2026 trên Task `#39` (`DAY24-T12-L5-LAM-LAI-T`), Job `#42`, 93 hộp pre-label vừa chạy lại. Bộ r0 và thông tin kiểm tra nằm tại [`l5-moi-20261210/`](l5-moi-20261210/README.md). Mốc Task `#45` trong hồ sơ trước chưa được dùng cho phiên mới này.
+
+### L5 bắt đầu lại · 10/12/2026
+
+- Người dùng chốt sáu frame `s02f36 s01f28 s03f14 s01f25 s04f06 s05f22`; vòng 1 `PDManh23 → quangts2531 → rifujin123`.
+- Đã kiểm tra task 39 đúng sáu frame, mỗi frame có bảy camera, đủ năm lớp cuboid và 93 hộp khớp dự đoán mới.
+- Snapshot r0 mới lưu riêng ở `ket-qua/l5-moi-20261210/r0_L5.csv`; giữ lại bộ cũ để truy vết. Đã lưu bản T có trợ lý AI hỗ trợ vào task 39: sửa 40 hộp, bỏ 14, thêm 5, còn 84 hộp. Đã xuất `ket-qua/l5-moi-20261210/r1_L5_T.csv` và cập nhật `ket-qua/snapshots/r1_L5_T.csv` sau khi sao lưu bản T trước.
+- Bàn giao K1: [báo cáo T](l5-moi-20261210/T-report.md), `changes_T.csv`, `pending_T.csv`, `flags_T.csv` và `flags_T_notes.csv` trong cùng thư mục. Còn 8 nhóm ca chờ phân xử; chưa có xác nhận K1/K2 cho phiên mới.
+- Nhánh bàn giao Git: [`Payjack123/K5-L2-DAY24-T12-CuboidChain:2A202603079`](https://github.com/Payjack123/K5-L2-DAY24-T12-CuboidChain/tree/2A202603079), mở PR về fork nhóm `rifujin123`. Cách lấy nhánh ghi trong README của phiên L5 mới.
+- Các snapshot K1/K2, audit và kết quả QC cũ chưa áp dụng cho task 39. Cần thực hiện lại các lượt kiểm và nghiệm thu trước khi kết luận Release cho bộ lô có L5 mới.

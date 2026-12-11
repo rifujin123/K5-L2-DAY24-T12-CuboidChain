@@ -1,0 +1,63 @@
+{
+  "task_id": 39,
+  "name": "DAY24-T12-L5-LAM-LAI-T",
+  "task_url": "http://localhost:8080/tasks/39",
+  "job_ids": [
+    42
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "name": "s01f25",
+      "cameras": 7
+    },
+    {
+      "index": 1,
+      "name": "s01f28",
+      "cameras": 7
+    },
+    {
+      "index": 2,
+      "name": "s02f36",
+      "cameras": 7
+    },
+    {
+      "index": 3,
+      "name": "s03f14",
+      "cameras": 7
+    },
+    {
+      "index": 4,
+      "name": "s04f06",
+      "cameras": 7
+    },
+    {
+      "index": 5,
+      "name": "s05f22",
+      "cameras": 7
+    }
+  ],
+  "cuboids": 93,
+  "tracks": 0,
+  "tags": 0,
+  "labels": [
+    "Bus",
+    "Car",
+    "Cyclist",
+    "Pedestrian",
+    "Truck"
+  ],
+  "counts_by_frame": {
+    "s01f25": 20,
+    "s01f28": 16,
+    "s02f36": 10,
+    "s03f14": 15,
+    "s04f06": 17,
+    "s05f22": 15
+  },
+  "checks": {
+    "frame_set_matches": true,
+    "seven_cameras_each": true,
+    "prelabel_geometry_matches": true
+  }
+}

@@ -1,5 +1,9 @@
 # Quyết định nghiệm thu QC 5 · Nhóm T12
 
+**Trạng thái hiện tại: Hold.** Ngày 10/12/2026, L5 bắt đầu lại từ pre-label trên task 39, job 42, đúng sáu frame trong lịch. Đã lưu bản T có trợ lý AI hỗ trợ với 84 hộp; còn 8 nhóm ca chờ phân xử và chưa có kiểm độc lập K1/K2. Cần hoàn thành các lượt kiểm, vòng 2 và nghiệm thu trên bộ v1 mới. Các số liệu và quyết định Release bên dưới thuộc hồ sơ trước, chưa áp dụng cho phiên L5 mới. Xem [báo cáo T mới](l5-moi-20261210/T-report.md).
+
+## Hồ sơ quyết định trước khi L5 bắt đầu lại
+
 - **Đầu mối QC 5:** `PDManh23`
 - **Bộ snapshot khóa (v1):** `ket-qua/snapshots/r2_L1_K2.csv` .. `r2_L5_K2.csv`
 - **Mốc commit / seed lấy mẫu:** `f36c946-v1-locked` / seed `2412`
